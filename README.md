@@ -45,7 +45,8 @@ A cross-platform mobile application built with React Native and Expo, designed t
 3. Then run your application by :
    npx expo start
 
-
+# Youtube Video Link: 
+https://youtu.be/R_icRuRioA4
 
 # References
 GeekMode School of React Native, 2022.Learn React Native and Create a custom picker. [online video] Available at:https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fyoutu.be%2FskOeXVsfxLk%3Fsi%3DGoM3015NO9vlcKq6&data=05%7C02%7CST10505979%40myemeris.edu.za%7Ca48b7806d59b42f4e21808df288425b2%7Ce10c8f44f469448fbc0dd781288ff01b%7C0%7C0%7C639274220176030534%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=bM0VHa0c3eLbeN6e7T6xkqEH6tIjRXsxz6oykbchQHg%3D&reserved=0 [Accessed 9 October 2026]
