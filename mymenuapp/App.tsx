@@ -70,7 +70,7 @@ function HomeScreen({ navigation }: { navigation: any }) {
         <SafeAreaView style={styles.container}>
           <ScrollView>
             <FadeInView>
-              <Text style={styles.WelcomeHeading}>Welcome To chistopher's Kitchen</Text>
+              <Text style={styles.WelcomeHeading}>Welcome To Chirstopher's Kitchen</Text>
               <Text style={styles.description}>Start to add your dish Items and manage your curlinary creations effortlessly.</Text>
 
               <TouchableOpacity
@@ -350,7 +350,7 @@ function AddDishScreen({ navigation, route }: { navigation: any; route: any }) {
   const dishToEdit = route.params?.dishToEdit;
   const [dishName, setDishName] = useState(dishToEdit ? dishToEdit.title : '');
   const [description, setDescription] = useState(dishToEdit ? dishToEdit.descrition : '');
-  const [course, setCourse] = useState(dishToEdit ? dishToEdit.course : 'Startet');
+  const [course, setCourse] = useState(dishToEdit ? dishToEdit.course : '');
   const [price, setPrice] = useState(dishToEdit ? dishToEdit.price : '');
 
   const handleSave = () => {
@@ -358,15 +358,14 @@ function AddDishScreen({ navigation, route }: { navigation: any; route: any }) {
       alert('Please Fill in the dish name, description and price');
       return;
     }
-    const cleanPrice = String(price).replace(/[^0-9.]/g, '');
-    const formattedPrice = `R{cleanPrice}`;
+   
 
     const savedDish = {
       id: dishToEdit ? dishToEdit.id : Date.now().toString(),
       title: dishName.trim(),
       description: description.trim(),
       course: course.trim(),
-      price: formattedPrice
+      price: price.trim()
     };
     navigation.navigate('DishDetail', {
       dish: savedDish,
@@ -487,7 +486,7 @@ function DishDetailScreen({ navigation, route }: { navigation: any; route: any }
             <TouchableOpacity
               style={styles.deleteButtonLarge}
               onPress={() => navigation.navigate('AddDish', { dishToEdit: dish })}>
-              <Text style={styles.primaryButtonText}>Eidt</Text>
+              <Text style={styles.primaryButtonText}>Edit</Text>
             </TouchableOpacity>
 
             <TouchableOpacity
