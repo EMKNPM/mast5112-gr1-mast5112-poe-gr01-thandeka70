@@ -63,6 +63,8 @@ HeroDev (2026) How to Navigate Between Two Screens in React Native (React Naviga
 
 MissCoding (2026) How to Set Background Image in React Native Apps - ImageBackground Component and Resize Modes. Available at: https://www.youtube.com/watch?v=pwzENbUVv4A (Accessed: 15 November 2026).
 
+StrockCake,2026. Chef Preparing Dish.Pinterest.[image online]. Available at: https://i.pinimg.com/1200x/70/16/45/7016456d08027365222999c9d5c7ceda.jpg [Accessed 15 November 2026].
+
 Net Ninja (2026) Full React Tutorial #14 - useEffect Hook (the basics). Available at: https://www.youtube.com/watch?v=gv9ugDJ1ynU (Accessed: 15 November 2026).
 
 PedroTech (2026) All React Hooks Explained - React Hooks Tutorial. Available at: https://www.youtube.com/watch?v=7Xz6q_sJ5A4 (Accessed: 15 November 2026).
