@@ -56,6 +56,18 @@ Nyeche C,2026.FlatList — Rendering Lists of Data | React Native Beginner Tutor
 
 Debnath P,2023.How to Create Search Filter in React Native | Search in FlatList.[online video] Available at:https://youtu.be/Q4S9M9rJAxk?si=4VU1_Tcy9uPPFfY7 [Accessed 9 October 2026]
 
+Academind (2026) React Native vs Flutter – What to choose. Available at: https://www.youtube.com/@academind (Accessed: 15 November 2026).
+
+HeroDev (2026) How to Navigate Between Two Screens in React Native (React Navigation Tutorial). Available at:https://www.youtube.com/watch?v=0_v4y4w8h_8 (Accessed: 15 November 2026).
+
+MissCoding (2026) How to Set Background Image in React Native Apps - ImageBackground Component and Resize Modes. Available at: https://www.youtube.com/watch?v=pwzENbUVv4A (Accessed: 15 November 2026).
+
+Net Ninja (2026) Full React Tutorial #14 - useEffect Hook (the basics). Available at: https://www.youtube.com/watch?v=gv9ugDJ1ynU (Accessed: 15 November 2026).
+
+PedroTech (2026) All React Hooks Explained - React Hooks Tutorial. Available at: https://www.youtube.com/watch?v=7Xz6q_sJ5A4 (Accessed: 15 November 2026).
+
+Programming with Mosh (2026) React Native Tutorial for Beginners - Build a React Native App. Available at: https://www.youtube.com/watch?v=0-S5a0eXPoc (Accessed: 15 November 2026).
+
 React Native Documentation (2026). Image - React Native. Available at: https://reactnative.dev/docs/image (Accessed: 15 November 2026).
 
 React Native Documentation (2026). Layout Props (Positioning). Available at: https://reactnative.dev/docs/layout-props (Accessed: 15 November 2026).
